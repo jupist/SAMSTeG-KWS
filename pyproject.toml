@@ -1,0 +1,15 @@
+[project]
+name = "samsteg"
+version = "0.1.0"
+description = "SAMSTeG: Subspace-Aware Hybrid Dropout + Multi-Scale Temporal Gating for edge keyword spotting"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.26.0",
+    "tensorboard>=2.20.0",
+    "tensorflow[and-cuda]>=2.20.0",
+    "tqdm>=4.67.1",
+]
+
+[tool.uv]
+dev-dependencies = []

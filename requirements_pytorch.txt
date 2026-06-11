@@ -1,0 +1,16 @@
+# PyTorch environment for SAMSTeG (bc_resnet)
+#
+# CPU-only install (default):
+#   pip install -r requirements_pytorch.txt
+#
+# GPU (CUDA) install — replace <CUDA_TAG> with your version, e.g. cu121, cu124, cu128:
+#   pip install -r requirements_pytorch.txt \
+#       --extra-index-url https://download.pytorch.org/whl/<CUDA_TAG>
+#
+# See available builds: https://pytorch.org/get-started/locally/
+
+torch>=2.1.0
+torchaudio>=2.1.0
+soundfile>=0.12.1
+tqdm>=4.67.1
+numpy>=1.26.0
